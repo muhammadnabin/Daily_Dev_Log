@@ -1,6 +1,6 @@
 # Daily Dev Log
 
-**Built by Nabin** · Original author: **Muhammad Nabin**
+by Muhammad Nabin
 
 The daily build log of Muhammad Nabin — robotics, embedded systems,
 drones and software, built and learned in public from Dhaka, Bangladesh.
@@ -32,13 +32,15 @@ no entry, nothing was logged that day.
 
 ## Licence
 
-Custom **Built by Nabin Attribution Licence** — you may use, copy,
-modify and distribute this project, including commercially, but you
-must retain clear visible credit (**Built by Nabin**, original author
-**Muhammad Nabin**) and must not claim the original work as your own
-or remove/obscure the credit and licence notices. See
-[`LICENSE`](LICENSE) for the full terms.
+This is a personal diary/blog. The writing here is © 2026
+Muhammad Nabin — all rights reserved.
+You are welcome to read it and share links; short quotations with
+clear credit and a link back are fine. Please do not copy,
+republish, modify, or commercially use the entries or other writing
+without prior written permission. Only `TEMPLATE.md` and
+`tools/new-entry.py` may be reused for your own dev log, with visible
+credit retained. See [`LICENSE`](LICENSE) for the full terms.
 
 ---
 
-**Built by Nabin** · Muhammad Nabin · The Tech Mortal
+Muhammad Nabin · The Tech Mortal

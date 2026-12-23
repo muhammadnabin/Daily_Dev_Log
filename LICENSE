@@ -1,58 +1,45 @@
-Built by Nabin Attribution Licence
+Daily Dev Log — Personal Writing Licence
 
-Copyright © 2026 Muhammad Nabin
+Copyright © 2026 Muhammad Nabin. All rights reserved.
 
-Built by Nabin
-Original author: Muhammad Nabin
+This repository is the personal daily build log (diary/blog) of
+Muhammad Nabin:
 
-Permission is granted, free of charge, to any person obtaining a copy of
-this project and its associated documentation and other files (the
-"Project"), to use, copy, modify, merge, publish, and distribute the
-Project, including for commercial purposes, subject to all of the
-following conditions:
+    https://github.com/muhammadnabin/Daily_Dev_Log
 
-1. Required credit
+1. The writing — all rights reserved
 
-   Every copy, substantial portion, modified version, and distribution of
-   the Project must retain this licence, the copyright notice above, and
-   clear visible credit in the following form:
+   The entries, README text, and all other writing in this repository
+   (the "Writing") are the original work of Muhammad Nabin. All rights
+   are reserved.
 
-       Built by Nabin
-       Original author: Muhammad Nabin
+   You may read the Writing and share links to it. Short quotations
+   are welcome with clear credit to Muhammad Nabin and a link back
+   to the original entry or repository.
 
-   Where reasonably applicable, the credit must appear in the README,
-   documentation, about or credits section, product listing, packaging, or
-   another place where project credits are normally shown. A link to the
-   original repository should be included where practical:
+   Except for that, you may not copy, republish, modify, translate,
+   distribute, or use the Writing, in whole or in substantial part,
+   commercially or otherwise, without prior written permission from
+   Muhammad Nabin. You must not claim the Writing as your own work or
+   remove, hide, or obscure the credit or copyright notices.
 
-       https://github.com/muhammadnabin/Daily_Dev_Log
+2. Template and helper script — exception
 
-2. No claim of original authorship
+   `TEMPLATE.md` and `tools/new-entry.py` may be used, copied, and
+   modified for your own dev log, provided a plain credit line is
+   retained: "Template/script by Muhammad Nabin (Built by Nabin)".
 
-   You may use and build on the Project, and you may separately credit your
-   own modifications, but you must not claim that you are the original
-   author or creator of the Project, present the Project or a substantial
-   part of it as your own original work, or remove, hide, or obscure the
-   required credit or notices.
+   This exception covers only those two files. It does not extend to
+   the entries or any other Writing in this repository.
 
 3. No endorsement
 
-   The names "Built by Nabin" and "Muhammad Nabin" may be used only for the
-   required attribution. They must not be used to imply endorsement,
-   sponsorship, approval, or affiliation by Muhammad Nabin without prior
-   written permission.
+   The name "Muhammad Nabin" may be used only for the credit and
+   quotation attribution described above. It must
+   not be used to imply endorsement, sponsorship, approval, or
+   affiliation by Muhammad Nabin without prior written permission.
 
-4. Redistribution
-
-   Any redistribution of the Project or a modified version must include
-   this licence and the required credit. If you distribute a modified
-   version, you must make clear that it has been modified and must not
-   present your changes as the original author's work.
-
-THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
-MUHAMMAD NABIN BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
-WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF,
-OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER DEALINGS IN THE
-PROJECT.
+THE WRITING AND FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL MUHAMMAD NABIN BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF
+THIS REPOSITORY OR ITS CONTENTS.
