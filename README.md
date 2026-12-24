@@ -28,7 +28,8 @@ no entry, nothing was logged that day.
 
 - [2026-12-23](logs/2026/12/2026-12-23.md) — Simon Says organised with
   custom licence + Mark 1.0.0; Classic ESP32 EchoBox renamed, advanced,
-  compile-verified and released; Bluetooth Classic A2DP vs BLE board limits.
+  compile-verified and released; AI Journey reached 30 chapters and went
+  live; GitHub profile rebuilt; Bluetooth Classic A2DP vs BLE board limits.
 
 ## Licence
 
