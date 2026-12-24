@@ -26,6 +26,10 @@ no entry, nothing was logged that day.
 
 ## Latest entries
 
+- [2026-12-24](logs/2026/12/2026-12-24.md) — Doom chatbot design sheet
+  with arms and legs for a later STL; FlyRadar32 chosen first, parts
+  check pending; LoRa messenger plan proposed; Lazy Lighting projector
+  setup working; GNSS vs GPS.
 - [2026-12-23](logs/2026/12/2026-12-23.md) — Simon Says organised with
   custom licence + Mark 1.0.0; Classic ESP32 EchoBox renamed, advanced,
   compile-verified and released; AI Journey reached 30 chapters and went
