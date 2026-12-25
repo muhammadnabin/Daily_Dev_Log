@@ -36,13 +36,14 @@ def main() -> int:
         day = datetime.now(ZoneInfo("Asia/Dhaka")).date()
 
     target = ROOT / "logs" / f"{day:%Y}" / f"{day:%m}" / f"{day:%Y-%m-%d}.md"
-    if target.exists():
-        print(f"Entry already exists, not overwriting: {target.relative_to(ROOT)}")
-        return 1
-
     text = TEMPLATE.read_text(encoding="utf-8").replace("{{DATE}}", f"{day:%Y-%m-%d}")
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(text, encoding="utf-8")
+    try:
+        with target.open("x", encoding="utf-8") as entry:
+            entry.write(text)
+    except FileExistsError:
+        print(f"Entry already exists, not overwriting: {target.relative_to(ROOT)}")
+        return 1
     print(f"Created {target.relative_to(ROOT)} — fill in Built / Learned / Fixed / Next, then commit.")
     return 0
 
