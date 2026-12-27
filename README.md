@@ -26,10 +26,17 @@ no entry, nothing was logged that day.
 
 ## Latest entries
 
-- [2026-12-24](logs/2026/12/2026-12-24.md) — Doom chatbot design sheet
-  with arms and legs for a later STL; FlyRadar32 chosen first, parts
-  check pending; LoRa messenger plan proposed; Lazy Lighting projector
-  setup working; GNSS vs GPS.
+- [2026-12-26](logs/2026/12/2026-12-26.md) — My Universe running on
+  PC; Village Mark 1.2 collision and door pathfinding; Ultron Universe
+  Mark 1.3–1.6 with Bangla agents; signature Matrix theme written down
+  with grid and scan animation.
+- [2026-12-25](logs/2026/12/2026-12-25.md) — My Universe building
+  started: Brain Mark 2 and Village Mark 1/1.1; merged fixes for Win
+  Sweep Buddy, Simon Says, AI Journey and the Dev Log itself.
+- [2026-12-24](logs/2026/12/2026-12-24.md) — My Universe planned as
+  the new priority project; Doom chatbot design sheet; FlyRadar32
+  chosen first; LoRa messenger plan; Lazy Lighting projector working;
+  AI Journey fixes live; buzzer volume slider.
 - [2026-12-23](logs/2026/12/2026-12-23.md) — Simon Says organised with
   custom licence + Mark 1.0.0; Classic ESP32 EchoBox renamed, advanced,
   compile-verified and released; AI Journey reached 30 chapters and went
