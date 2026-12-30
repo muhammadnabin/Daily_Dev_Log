@@ -26,6 +26,20 @@ no entry, nothing was logged that day.
 
 ## Latest entries
 
+- [2026-12-30](logs/2026/12/2026-12-30.md) — ESP32-C5 bring-up
+  debugging: stacked boot blockers found by serial log, ESP-IDF
+  version vs chip-revision support; swappable IR module designed;
+  classic CYD pinout verified; T-Dongle-S3 variant confirmed.
+- [2026-12-29](logs/2026/12/2026-12-29.md) — Mortal-Wave-Watch
+  Mark 0.4.9 dashboard, Mark 0.5.0 home-router sensing link, and
+  0.5.1/0.5.2 fix builds; bench lessons on CSI rates, JSON and
+  detection fusion.
+- [2026-12-28](logs/2026/12/2026-12-28.md) — Mortal-Wave-Watch
+  Mark 0.4.8: home Wi-Fi setup, GitHub OTA, cleaner nodes panel;
+  detection, calibration and AGC lessons from the bench.
+- [2026-12-27](logs/2026/12/2026-12-27.md) — Mortal-Wave-Watch
+  Mark 0.4.7 coordinator build; Daily Dev Log caught up and
+  published; profile banner stats moved to hourly.
 - [2026-12-26](logs/2026/12/2026-12-26.md) — My Universe running on
   PC; Village Mark 1.2 collision and door pathfinding; Ultron Universe
   Mark 1.3–1.6 with Bangla agents; signature Matrix theme written down
