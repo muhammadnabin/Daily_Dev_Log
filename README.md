@@ -26,6 +26,9 @@ no entry, nothing was logged that day.
 
 ## Latest entries
 
+- [2026-12-31](logs/2026/12/2026-12-31.md) — ESP-IDF 5.5.4 proven on
+  the ESP32-C5; NM-CYD-C5 portrait UI built demo-first; Mark 2 started;
+  shared-SPI and brownout lessons.
 - [2026-12-30](logs/2026/12/2026-12-30.md) — ESP32-C5 bring-up
   debugging: stacked boot blockers found by serial log, ESP-IDF
   version vs chip-revision support; swappable IR module designed;
